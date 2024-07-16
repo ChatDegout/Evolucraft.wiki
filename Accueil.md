@@ -12,8 +12,8 @@
  - [Chaman](https://github.com/ChatDegout/Evolucraft/wiki/Chaman) 🔅​
  - [Invocateur](https://github.com/ChatDegout/Evolucraft/wiki/Invocateur) ❓​
  - [Moine](https://github.com/ChatDegout/Evolucraft/wiki/Moine) 🥋​
- - [Guerrier Dragon](https://github.com/ChatDegout/Evolucraft/wiki/Guerrier_Dragon) 🐲​
+ - [Guerrier Dragon](https://github.com/ChatDegout/Evolucraft/wiki/Guerrier-Dragon) 🐲​
  - [Clerc](https://github.com/ChatDegout/Evolucraft/wiki/Clerc) 🌟​
- - [Artiste Martial](https://github.com/ChatDegout/Evolucraft/wiki/Artiste_Martial) ​👊​​
+ - [Artiste Martial](https://github.com/ChatDegout/Evolucraft/wiki/Artiste-Martial) ​👊​​
  - [Artificier](https://github.com/ChatDegout/Evolucraft/wiki/Artificier) 💣​
 
