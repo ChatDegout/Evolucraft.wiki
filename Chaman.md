@@ -1,0 +1,1 @@
+Laser à plus de 2 Millions de dégrès mais aucun dégat (source internet)
